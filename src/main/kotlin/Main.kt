@@ -1,5 +1,8 @@
 fun main() {
-    println("What's your name?")
-    val name = readln()
-    println("Hello, $name!")
+    val popcorn = 5
+    val hotdog = 7
+    var customers = 10
+
+    customers = 8
+    println(customers)
 }
