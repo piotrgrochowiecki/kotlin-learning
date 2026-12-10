@@ -1,4 +1,4 @@
 fun main() {
-    val shapes: MutableList<String> = mutableListOf("triangle", "square", "circle")
-    val shapesLocked: List<String> = shapes
+    val shapes = listOf("triangle", "square", "circle")
+    println("The first item is ${shapes[0]}")
 }
