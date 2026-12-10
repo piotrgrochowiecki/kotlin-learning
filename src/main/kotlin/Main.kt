@@ -1,7 +1,4 @@
 fun main() {
-    val readOnlyList = listOf("triangle", "cycle", "circle")
-    println(readOnlyList)
-
-    val shapes: MutableList<String> = mutableListOf("triangle", "line")
-    println(shapes)
+    val shapes: MutableList<String> = mutableListOf("triangle", "square", "circle")
+    val shapesLocked: List<String> = shapes
 }
