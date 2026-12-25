@@ -1,5 +1,9 @@
 fun main() {
-    val readOnlyFruit = setOf("apple", "banana", "cherry", "cherry")
+    val fruit: MutableSet<String> = mutableSetOf("apple", "banana", "cherry")
 
-    println(readOnlyFruit)
+    println("Mutable set before $fruit")
+
+    fruit.add("orange")
+
+    println("Mutable set after modification $fruit")
 }
