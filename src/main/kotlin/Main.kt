@@ -6,4 +6,7 @@ fun main() {
     fruit.add("orange")
 
     println("Mutable set after modification $fruit")
+
+    val lockedFruit: Set<String> = fruit
+    println("Locked $lockedFruit")
 }
