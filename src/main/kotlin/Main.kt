@@ -8,5 +8,5 @@ fun main() {
     println("Mutable set after modification $fruit")
 
     val lockedFruit: Set<String> = fruit
-    println("Locked $lockedFruit")
+    println("Locked set has ${lockedFruit.size}")
 }
