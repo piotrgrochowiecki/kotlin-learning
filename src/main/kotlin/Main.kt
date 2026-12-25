@@ -7,4 +7,8 @@ fun main() {
 
     shapes.remove("square")
     println("List after removing square from it $shapes")
+
+    println("List has ${shapes.size} elements")
+
+    println("Is square in the list: ${"square" in shapes}")
 }
